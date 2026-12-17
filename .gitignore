@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local config / secrets
+.env
+
+# Project notes, build plan and spec (kept locally)
+CLAUDE.md
+plan.md
+project_idea.md
+
+# Data (raw dataset is downloaded by the user; databases are generated)
+data/raw/
+data/*.db
+data/*.db-journal
+data/*.tmp
+
+# Generated evaluation reports
+evaluation/reports/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

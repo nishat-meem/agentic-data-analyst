@@ -1,0 +1,24 @@
+/* Small layout polish only. No colors here: the theme lives in .streamlit/config.toml.
+   Cards are st.container(border=True, key="card_...") → Streamlit adds class st-key-card_... */
+
+div[class*="st-key-card_"],
+div.st-key-ai_panel {
+  border-radius: 0.75rem;
+}
+
+/* KPI value: large, but not shouting. */
+div[class*="st-key-card_kpi"] [data-testid="stMetricValue"] {
+  font-size: 1.9rem;
+  font-weight: 600;
+}
+
+/* Tighter spacing between a card title row and its content. */
+div[class*="st-key-card_"] [data-testid="stMarkdownContainer"] p {
+  margin-bottom: 0.1rem;
+}
+
+/* The SQL popover button stays small in a card header. */
+div[class*="st-key-card_"] [data-testid="stPopoverButton"] {
+  padding: 0.1rem 0.6rem;
+  min-height: 0;
+}

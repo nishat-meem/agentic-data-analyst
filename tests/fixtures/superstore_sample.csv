@@ -1,0 +1,31 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+1,CA-2016-100001,1/15/2016,1/19/2016,Standard Class,AA-10001,Alice Archer,Consumer,United States,Seattle,Washington,98105,West,FUR-CH-1001,Furniture,Chairs,Comfort Task Chair,200.00,2,0,40.00
+2,CA-2016-100001,1/15/2016,1/19/2016,Standard Class,AA-10001,Alice Archer,Consumer,United States,Seattle,Washington,98105,West,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",20.00,4,0,8.00
+3,CA-2016-100002,2/3/2016,2/5/2016,Second Class,BB-10002,Bob Baker,Corporate,United States,New York City,New York,10024,East,TEC-PH-3001,Technology,Phones,Conference Phone - Black,300.00,1,0,60.00
+4,CA-2016-100002,2/3/2016,2/5/2016,Second Class,BB-10002,Bob Baker,Corporate,United States,New York City,New York,10024,East,OFF-BI-2002,Office Supplies,Binders,Easy-Open “Heavy Duty” Binder,15.00,3,0.2,-3.00
+5,CA-2016-100002,2/3/2016,2/5/2016,Second Class,BB-10002,Bob Baker,Corporate,United States,New York City,New York,10024,East,TEC-AC-3002,Technology,Accessories,USB Flash Drive 8GB,25.00,1,0,5.00
+6,CA-2016-100003,3/10/2016,3/10/2016,Same Day,CC-10003,Chloé Carter,Home Office,United States,Providence,Rhode Island,2908,East,OFF-FU-2003,Office Supplies,Furnishings,LED  Desk Lamp ,45.00,1,0,9.00
+7,CA-2016-100004,6/21/2016,6/26/2016,Standard Class,DD-10004,Dan Diaz,Consumer,United States,Houston,Texas,77095,Central,FUR-TA-1002,Furniture,Tables,"Oak Meeting Table, 6ft",600.00,1,0.3,-60.00
+8,CA-2016-100004,6/21/2016,6/26/2016,Standard Class,DD-10004,Dan Diaz,Consumer,United States,Houston,Texas,77095,Central,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",10.00,2,0,4.00
+9,CA-2016-100004,6/21/2016,6/26/2016,Standard Class,DD-10004,Dan Diaz,Consumer,United States,Houston,Texas,77095,Central,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",10.00,2,0,4.00
+10,CA-2016-100014,8/8/2016,8/12/2016,Standard Class,CC-10003,Chloé Carter,Home Office,United States,Seattle,Washington,98105,West,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",15.00,3,0,6.00
+11,CA-2016-100014,8/8/2016,8/12/2016,Standard Class,CC-10003,Chloé Carter,Home Office,United States,Seattle,Washington,98105,West,TEC-PH-3001,Technology,Phones,Conference Phone - Black,150.00,1,0.5,-30.00
+12,CA-2016-100005,11/30/2016,12/4/2016,First Class,AA-10001,Alice Archer,Consumer,United States,Los Angeles,California,90036,West,TEC-AC-3002,Technology,Accessories,USB Flash Drive 8GB,50.00,2,0,10.00
+13,CA-2016-100005,11/30/2016,12/4/2016,First Class,AA-10001,Alice Archer,Consumer,United States,Los Angeles,California,90036,West,TEC-PH-3001,Technology,Phones,Conference Phone - Black,280.00,1,0.1,28.00
+14,CA-2016-100006,12/28/2016,1/2/2017,Standard Class,BB-10002,Bob Baker,Corporate,United States,Henderson,Kentucky,42420,South,FUR-CH-1001,Furniture,Chairs,Comfort Task Chair,100.00,1,0,20.00
+15,CA-2017-100007,1/5/2017,1/9/2017,Standard Class,CC-10003,Chloé Carter,Home Office,United States,New York City,New York,10024,East,OFF-BI-2002,Office Supplies,Binders,Easy-Open “Heavy Duty” Binder,30.00,6,0.2,-6.00
+16,CA-2017-100007,1/5/2017,1/9/2017,Standard Class,CC-10003,Chloé Carter,Home Office,United States,New York City,New York,10024,East,TEC-AC-3002,Technology,Accessories,USB Flash Drive 8 GB,25.00,1,0,5.00
+17,CA-2017-100008,2/14/2017,2/16/2017,Second Class,DD-10004,Dan Diaz,Consumer,United States,Seattle,Washington,98105,West,FUR-TA-1002,Furniture,Tables,"Oak Meeting Table, 6ft",700.00,1,0,140.00
+18,CA-2017-100008,2/14/2017,2/16/2017,Second Class,DD-10004,Dan Diaz,Consumer,United States,Seattle,Washington,98105,West,OFF-FU-2003,Office Supplies,Furnishings,LED  Desk Lamp ,90.00,2,0,18.00
+19,CA-2017-100009,4/1/2017,4/6/2017,Standard Class,AA-10001,Alice Archer,Consumer,United States,Seattle,Washington,98105,West,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",40.00,8,0,16.00
+20,CA-2017-100009,4/1/2017,4/6/2017,Standard Class,AA-10001,Alice Archer,Consumer,United States,Seattle,Washington,98105,West,FUR-CH-1001,Furniture,Chairs,Comfort Task Chair,220.00,2,0.15,22.00
+21,CA-2017-100010,7/4/2017,7/4/2017,Same Day,BB-10002,Bob Baker,Corporate,United States,Houston,Texas,77095,Central,TEC-PH-3001,Technology,Phones,Conference Phone - Black,320.00,1,0,64.00
+22,CA-2017-100010,7/4/2017,7/4/2017,Same Day,BB-10002,Bob Baker,Corporate,United States,Houston,Texas,77095,Central,OFF-BI-2002,Office Supplies,Binders,Easy-Open “Heavy Duty” Binder,10.00,2,0,2.00
+23,CA-2017-100011,9/9/2017,9/13/2017,First Class,CC-10003,Chloé Carter,Home Office,United States,Providence,Rhode Island,2908,East,TEC-AC-3002,Technology,Accessories,USB Flash Drive 8GB,75.00,3,0,15.00
+24,CA-2017-100011,9/9/2017,9/13/2017,First Class,CC-10003,Chloé Carter,Home Office,United States,Providence,Rhode Island,2908,East,FUR-CH-1001,Furniture,Chairs,Comfort Task Chair,110.00,1,0,22.00
+25,CA-2017-100011,9/9/2017,9/13/2017,First Class,CC-10003,Chloé Carter,Home Office,United States,Providence,Rhode Island,2908,East,OFF-PA-2001,Office Supplies,Paper,"Copy Paper, 500 sheets",5.00,1,0,2.00
+26,CA-2017-100012,10/31/2017,11/4/2017,Standard Class,DD-10004,Dan Diaz,Consumer,United States,Henderson,Kentucky,42420,South,FUR-TA-1002,Furniture,Tables,"Oak Meeting Table, 6ft",500.00,1,0.5,-100.00
+27,CA-2017-100012,10/31/2017,11/4/2017,Standard Class,DD-10004,Dan Diaz,Consumer,United States,Henderson,Kentucky,42420,South,OFF-FU-2003,Office Supplies,Furnishings,LED  Desk Lamp ,45.00,1,0,9.00
+28,CA-2017-100013,12/20/2017,12/26/2017,Second Class,AA-10001,Alice Archer,Consumer,United States,Los Angeles,California,90036,West,TEC-PH-3001,Technology,Phones,Conference Phone - Black,600.00,2,0,120.00
+29,CA-2017-100013,12/20/2017,12/26/2017,Second Class,AA-10001,Alice Archer,Consumer,United States,Los Angeles,California,90036,West,OFF-BI-2002,Office Supplies,Binders,Easy-Open “Heavy Duty” Binder,20.00,4,0.2,-4.00
+30,CA-2017-100013,12/20/2017,12/26/2017,Second Class,AA-10001,Alice Archer,Consumer,United States,Los Angeles,California,90036,West,TEC-AC-3002,Technology,Accessories,USB Flash Drive 8GB,25.00,1,0,5.00
