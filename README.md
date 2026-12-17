@@ -196,16 +196,6 @@ unchanged.
 - **Numbers are checked, labels aren't:** an answer could name the wrong category next to a
   correct number.
 
-## Possible next steps
-
-- **Conversation memory:** follow-up questions ("and for 2016?") using the previous question
-  and SQL as context.
-- **Filter-aware chat:** pass the current dashboard filters to the agent.
-- **Streaming trace:** show each step as it runs instead of after the answer.
-- **Reshape one-row results:** turn a row with a column per year into one row per year, so it
-  gets a chart and the period-over-period analysis.
-- **Label grounding:** check that the categories named in an answer appear in the rows.
-- **Pin answers to the dashboard:** keep a chat chart as a dashboard card.
 
 ## Development
 
